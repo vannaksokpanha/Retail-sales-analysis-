@@ -16,3 +16,4 @@ This project applies the complete statistical workflow from **Lectures 01–08**
 3. **RQ3 (Drivers & Forecasting):** How strongly do `Sales`, `Discount`, `Quantity`, `Category`, and `Region` predict order `Profit`, and what is the 6-month forecast for total monthly sales?
 
 
+# Retail-sales-analysis-
