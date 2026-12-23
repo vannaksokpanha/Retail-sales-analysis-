@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Stats Visualized — a warm, interactive retail statistics course for complete beginners.">
+  <title>Stats Visualized · Retail Statistics</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle course map" title="Toggle course map">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+    </button>
+
+    <a class="brand" href="#" id="brandBtn" aria-label="Stats Visualized home">
+      <svg class="cube" viewBox="0 0 48 48" aria-hidden="true">
+        <polygon points="24 4 42.5 14.5 24 25 5.5 14.5" fill="#ffbe8c"/>
+        <polygon points="5.5 14.5 24 25 24 44 5.5 33.5" fill="#e46f2d"/>
+        <polygon points="42.5 14.5 24 25 24 44 42.5 33.5" fill="#178a86"/>
+        <path d="M14.2 9.3 24 14.8 33.8 9.3" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">Stats <em>Visualized</em></span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Primary">
+      <button type="button" data-view="lessons" class="is-active">Lessons</button>
+      <button type="button" data-view="practice">Practice</button>
+      <button type="button" data-view="glossary">Glossary</button>
+      <button type="button" data-view="present">Present</button>
+    </nav>
+
+    <label class="search" for="search">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.6" cy="8.6" r="5.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m12.8 12.8 4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <span class="sr-only">Search lessons and glossary</span>
+      <input id="search" type="search" placeholder="Search lessons, terms…" autocomplete="off" spellcheck="false">
+    </label>
+  </header>
+
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+
+  <div class="layout" id="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Course map"></aside>
+    <main class="main" id="main" tabindex="-1"></main>
+    <aside class="card" id="card" aria-label="Lesson steps"></aside>
+  </div>
+
+  <noscript><p class="noscript">Stats Visualized needs JavaScript enabled to show lessons and interactive visuals.</p></noscript>
+
+  <script src="lessons.js"></script>
+  <script src="visuals.js"></script>
+  <script src="distribution.js"></script>
+  <script src="analysis.js"></script>
+  <script src="basics.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
