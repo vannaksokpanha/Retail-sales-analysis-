@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "mkdir -p public/figures && cp learn/index.html public/index.html && cp learn/*.js public/ && cp learn/app.css public/app.css && cp learn/store.svg public/store.svg && cp figures/fig05b_normality_qq.png public/figures/fig05b_normality_qq.png",
+  "outputDirectory": "public"
+}
